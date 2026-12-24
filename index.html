@@ -18,51 +18,49 @@
         <span class="hero__name">Emiri Takagi</span>
         <span class="hero__title">Portfolio</span>
       </h1>
-      <nav class="hero__nav" aria-label="Works">
-        <p class="hero__nav-label"><a href="#works">Works</a></p>
-        <ul class="hero__nav-list">
-          <li><a href="#uiux-design"><img src="assets/line-short.svg" width="27" height="1" alt="">UI/UX Design</a></li>
-          <li><a href="#web-design"><img src="assets/line-short.svg" width="27" height="1" alt="">Web Design</a></li>
-          <li><a href="#graphic-design"><img src="assets/line-short.svg" width="27" height="1" alt="">Graphic Design</a></li>
-          <li><a href="#bi-design"><img src="assets/line-short.svg" width="27" height="1" alt="">BI Design</a></li>
-        </ul>
-      </nav>
     </header>
 
-    <main id="works" class="content">
+    <main>
 
-      <!-- UI/UX Design -->
-      <section id="uiux-design" class="section">
-        <h2 class="section__title">UI/UX Design</h2>
-        <div class="works">
-
-          <article class="work">
-            <div class="ui-grid">
-              <div class="ui-grid__row">
-                <img src="assets/ui-deca-1.png" width="2880" height="1700" alt="DECA Cloud 画面1" loading="lazy">
-                <img src="assets/ui-deca-2.png" width="2880" height="1990" alt="DECA Cloud 画面2" loading="lazy">
-              </div>
-              <div class="ui-grid__row">
-                <img src="assets/ui-deca-3.png" width="1200" height="3622" alt="DECA Cloud 画面3" loading="lazy">
-                <img src="assets/ui-deca-4.png" width="1200" height="3964" alt="DECA Cloud 画面4" loading="lazy">
-              </div>
-            </div>
-            <div class="work__body">
-              <div class="work__meta">
-                <h3 class="work__name">DECA Cloud</h3>
-                <div class="work__resp">
-                  <p class="work__resp-label">Responsibilities</p>
-                  <p class="work__resp-text">UI/UXデザイン、コピーライティング</p>
-                </div>
-              </div>
-              <div class="work__detail">
-                <p class="work__desc">「LINE」「メール」のクロスチャネルで施策展開ができるBtoC向けのMAツール。「鉄板施策」でテンプレートに沿って簡単に施策作成ができたり、「カスタム施策」でユーザーの要望に合わせた細かい設定が可能です。</p>
-              </div>
-            </div>
-          </article>
-
+    <!-- About -->
+    <section id="about" class="section about">
+      <h2 class="section__title">About</h2>
+      <div class="about__inner">
+        <div class="about__photo">
+          <img src="assets/profile.jpg" alt="Emiri Takagi" loading="lazy">
         </div>
-      </section>
+        <div class="about__body">
+          <div class="about__intro">
+            <p class="about__name">Emiri Takagi</p>
+            <p class="about__text">愛知県出身。名古屋学芸大学メディア造形学部デザイン学部を卒業後、名古屋の老舗デザイン事務所、株式会社山崎デザイン事務所にて1年半勤務。グラフィックデザイン、広告デザインの基礎を学ぶ。その後、Web制作会社であるアライブ株式会社にてWebデザイナーとして4年間働く。Webデザインだけでなく、プロジェクトマネジメント、クライアントとの折衝も含め包括的な学びを得る。フィリピンでの英語留学、カナダでのワーキングホリデーを経て上京し、株式会社Resolaでの勤務を開始。自社のSaaSプロダクトや個別カスタム案件のUI/UXデザインを担当している。</p>
+          </div>
+          <div class="skills">
+            <h3 class="skills__title">Skills</h3>
+            <dl class="skills__grid">
+              <div class="skill"><div class="skill__row"><dt>Figma</dt><dd>4年</dd></div><img src="assets/line-skill.svg" width="344.5" height="1" alt=""></div>
+              <div class="skill"><div class="skill__row"><dt>Adobe Illustrator</dt><dd>6年</dd></div><img src="assets/line-skill.svg" width="344.5" height="1" alt=""></div>
+              <div class="skill"><div class="skill__row"><dt>Adobe Photoshop</dt><dd>6年</dd></div><img src="assets/line-skill.svg" width="344.5" height="1" alt=""></div>
+              <div class="skill"><div class="skill__row"><dt>Adobe XD</dt><dd>4年</dd></div><img src="assets/line-skill.svg" width="344.5" height="1" alt=""></div>
+              <div class="skill"><div class="skill__row"><dt>TOEIC</dt><dd>940</dd></div><img src="assets/line-skill.svg" width="344.5" height="1" alt=""></div>
+              <div class="skill"><div class="skill__row"><dt>IELTS</dt><dd>6.5</dd></div><img src="assets/line-skill.svg" width="344.5" height="1" alt=""></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Works -->
+    <nav id="works" class="works-nav" aria-label="Works">
+      <h2 class="section__title">Works</h2>
+      <ul class="works-nav-list">
+        <li><a href="#web-design"><img src="assets/line-short.svg" width="27" height="1" alt="">Web Design</a></li>
+        <li><a href="#uiux-design"><img src="assets/line-short.svg" width="27" height="1" alt="">UI/UX Design</a></li>
+        <li><a href="#graphic-design"><img src="assets/line-short.svg" width="27" height="1" alt="">Graphic Design</a></li>
+        <li><a href="#bi-design"><img src="assets/line-short.svg" width="27" height="1" alt="">BI Design</a></li>
+      </ul>
+    </nav>
+
+    <div class="content">
 
       <!-- Web Design -->
       <section id="web-design" class="section">
@@ -81,7 +79,7 @@
                   <p class="work__resp-text">プロジェクトマネジメント、Webディレクション、Webデザイン、フォトディレクション、コピーライティング</p>
                 </div>
               </div>
-              <div class="work__detail">
+              <div class="work__detail work__detail--start">
                 <p class="work__desc">名古屋市今池区にある婦人科クリニックのWebサイト。婦人科に通うことに対する患者さんの不安を和らげ、安心感を与えることを目的として、クリニックの写真とそこで働く看護師さんの写真をふんだんに使用しています。ピンクと黄色を基調とし、優しさや思いやり、安心感が感じられるデザインにすることを意識しました。</p>
                 <a class="btn-view" href="https://nagoya-yamahara-lc.jp/" target="_blank" rel="noopener noreferrer">View Website<img src="assets/icon-external.svg" width="20" height="20" alt=""></a>
               </div>
@@ -141,6 +139,58 @@
               <div class="work__detail">
                 <p class="work__desc">愛知県安城市にあるフュージョンレストランのWebサイト。サイト内のコンテンツのほとんどはCMSで更新が可能です。クライアントが自由に、美しいページを作れるように、テキストとコンテンツの幅のバランスに細心の注意を払っています。</p>
                 <a class="btn-view" href="https://saryou-sakura.com/" target="_blank" rel="noopener noreferrer">View Website<img src="assets/icon-external.svg" width="20" height="20" alt=""></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="work">
+            <div class="work__image work__image--kurachi" style="aspect-ratio:1200/801">
+              <img src="assets/web-kurachi.png" alt="倉地紙工所 Webサイト" loading="lazy">
+            </div>
+            <div class="work__body">
+              <div class="work__meta">
+                <h3 class="work__name">倉地紙工所</h3>
+                <div class="work__resp">
+                  <p class="work__resp-label">Responsibilities</p>
+                  <p class="work__resp-text">プロジェクトマネジメント、Webデザイン</p>
+                </div>
+              </div>
+              <div class="work__detail">
+                <p class="work__desc">トムソン加工やピナクル加工などに特化した紙加工工場のWebサイト。企業ロゴに合わせ、ブルーとピンクをベースに、シンプルなページ構成とデザインで、ユーザーにとって見やすいデザインになるよう心がけています。</p>
+                <a class="btn-view" href="https://kurachi-shikoujyo.jp/" target="_blank" rel="noopener noreferrer">View Website<img src="assets/icon-external.svg" width="20" height="20" alt=""></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- UI/UX Design -->
+      <section id="uiux-design" class="section">
+        <h2 class="section__title">UI/UX Design</h2>
+        <div class="works">
+
+          <article class="work">
+            <div class="ui-grid">
+              <div class="ui-grid__row">
+                <img src="assets/ui-deca-1.png" width="2880" height="1700" alt="DECA Cloud 画面1" loading="lazy">
+                <img src="assets/ui-deca-2.png" width="2880" height="1990" alt="DECA Cloud 画面2" loading="lazy">
+              </div>
+              <div class="ui-grid__row">
+                <img src="assets/ui-deca-3.png" width="1200" height="3622" alt="DECA Cloud 画面3" loading="lazy">
+                <img src="assets/ui-deca-4.png" width="1200" height="3964" alt="DECA Cloud 画面4" loading="lazy">
+              </div>
+            </div>
+            <div class="work__body">
+              <div class="work__meta">
+                <h3 class="work__name">DECA Cloud</h3>
+                <div class="work__resp">
+                  <p class="work__resp-label">Responsibilities</p>
+                  <p class="work__resp-text">UI/UXデザイン、コピーライティング</p>
+                </div>
+              </div>
+              <div class="work__detail work__detail--start">
+                <p class="work__desc">「LINE」「メール」のクロスチャネルで施策展開ができるBtoC向けのMAツール。「鉄板施策」でテンプレートに沿って簡単に施策作成ができたり、「カスタム施策」でユーザーの要望に合わせた細かい設定が可能です。<br>水色とオレンジを基調とし、マーケティングツールに慣れていない担当者の方にも親しみやすさを感じてもらえるようにデザインしました。</p>
               </div>
             </div>
           </article>
@@ -246,34 +296,8 @@
           </div>
         </div>
       </section>
+    </div>
     </main>
-
-    <!-- About -->
-    <section id="about" class="section about">
-      <h2 class="section__title">About</h2>
-      <div class="about__inner">
-        <div class="about__photo">
-          <img src="assets/profile.jpg" alt="Emiri Takagi" loading="lazy">
-        </div>
-        <div class="about__body">
-          <div class="about__intro">
-            <p class="about__name">Emiri Takagi</p>
-            <p class="about__text">愛知県出身。名古屋学芸大学メディア造形学部デザイン学部を卒業後、名古屋の老舗デザイン事務所、株式会社山崎デザイン事務所にて1年半勤務。グラフィックデザイン、広告デザインの基礎を学ぶ。その後、Web制作会社であるアライブ株式会社にてWebデザイナーとして4年間働く。Webデザインだけでなく、プロジェクトマネジメント、クライアントとの折衝も含め包括的な学びを得る。フィリピンでの英語留学、カナダでのワーキングホリデーを経て上京し、株式会社Resolaでの勤務を開始。自社のSaaSプロダクトや個別カスタム案件のUI/UXデザインを担当している。</p>
-          </div>
-          <div class="skills">
-            <h3 class="skills__title">Skills</h3>
-            <dl class="skills__grid">
-              <div class="skill"><div class="skill__row"><dt>Figma</dt><dd>4年</dd></div><img src="assets/line-skill.svg" width="344.5" height="1" alt=""></div>
-              <div class="skill"><div class="skill__row"><dt>Adobe Illustrator</dt><dd>6年</dd></div><img src="assets/line-skill.svg" width="344.5" height="1" alt=""></div>
-              <div class="skill"><div class="skill__row"><dt>Adobe Photoshop</dt><dd>6年</dd></div><img src="assets/line-skill.svg" width="344.5" height="1" alt=""></div>
-              <div class="skill"><div class="skill__row"><dt>Adobe XD</dt><dd>4年</dd></div><img src="assets/line-skill.svg" width="344.5" height="1" alt=""></div>
-              <div class="skill"><div class="skill__row"><dt>TOEIC</dt><dd>940</dd></div><img src="assets/line-skill.svg" width="344.5" height="1" alt=""></div>
-              <div class="skill"><div class="skill__row"><dt>IELTS</dt><dd>6.5</dd></div><img src="assets/line-skill.svg" width="344.5" height="1" alt=""></div>
-            </dl>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <footer class="footer">
       <p class="footer__copy">© 2026 Emiri Takagi</p>
